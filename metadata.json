@@ -1,0 +1,8 @@
+{
+  "name": "WanderGuide — The World's Ultimate Travel Companion",
+  "description": "Discover 30 countries, explore verified destinations, calculate journey costs from home, discover hotels, authentic foods, bike & car rentals, interactive world map, and plan trips with Wander AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
